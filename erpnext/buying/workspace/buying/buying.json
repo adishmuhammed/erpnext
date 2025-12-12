@@ -5,7 +5,7 @@
    "label": "Purchase Order Trends"
   }
  ],
- "content": "[{\"id\":\"I3JijHOxil\",\"type\":\"onboarding\",\"data\":{\"onboarding_name\":\"Buying\",\"col\":12}},{\"id\":\"j3dJGo8Ok6\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Purchase Order Trends\",\"col\":12}},{\"id\":\"oN7lXSwQji\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Ivw1PI_wEJ\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Your Shortcuts</b></span>\",\"col\":12}},{\"id\":\"RrWFEi4kCf\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item\",\"col\":3}},{\"id\":\"RFIakryyJP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Material Request\",\"col\":3}},{\"id\":\"bM10abFmf6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Order\",\"col\":3}},{\"id\":\"lR0Hw_37Pu\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Analytics\",\"col\":3}},{\"id\":\"_HN0Ljw1lX\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Order Analysis\",\"col\":3}},{\"id\":\"kuLuiMRdnX\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Dashboard\",\"col\":3}},{\"id\":\"tQFeiKptW2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Learn Procurement\",\"col\":3}},{\"id\":\"0NiuFE_EGS\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Xe2GVLOq8J\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports &amp; Masters</b></span>\",\"col\":12}},{\"id\":\"QwqyG6XuUt\",\"type\":\"card\",\"data\":{\"card_name\":\"Buying\",\"col\":4}},{\"id\":\"bTPjOxC_N_\",\"type\":\"card\",\"data\":{\"card_name\":\"Items & Pricing\",\"col\":4}},{\"id\":\"87ht0HIneb\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}},{\"id\":\"EDOsBOmwgw\",\"type\":\"card\",\"data\":{\"card_name\":\"Supplier\",\"col\":4}},{\"id\":\"oWNNIiNb2i\",\"type\":\"card\",\"data\":{\"card_name\":\"Supplier Scorecard\",\"col\":4}},{\"id\":\"7F_13-ihHB\",\"type\":\"card\",\"data\":{\"card_name\":\"Key Reports\",\"col\":4}},{\"id\":\"pfwiLvionl\",\"type\":\"card\",\"data\":{\"card_name\":\"Other Reports\",\"col\":4}},{\"id\":\"8ySDy6s4qn\",\"type\":\"card\",\"data\":{\"card_name\":\"Regional\",\"col\":4}}]",
+ "content": "[{\"id\": \"11a88f01-5\", \"type\": \"header\", \"data\": {\"text\": \"\\n        <div class=\\\"dashboard-banner\\\">\\n            <h4>Welcome to Buying</h4>\\n            <p>Streamline your procurement process.</p>\\n            <ul>\\n                <li><b>Supplier:</b> Manage your vendor database.</li>\\n                <li><b>Request for Quotation:</b> Ask suppliers for pricing.</li>\\n                <li><b>Purchase Order:</b> Place orders for goods and services.</li>\\n                <li><b>Purchase Invoice:</b> Record bills from your suppliers.</li>\\n            </ul>\\n        </div>\\n        \", \"col\": 12}}, {\"id\": \"9789baeb-f\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"4f159e1e-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Supplier\", \"col\": 3}}, {\"id\": \"2e9b2bf5-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Request for Quotation\", \"col\": 3}}, {\"id\": \"dc148c76-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Purchase Order\", \"col\": 3}}, {\"id\": \"3359ea47-d\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Purchase Invoice\", \"col\": 3}}, {\"id\": \"7d82fec7-d\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Item\", \"col\": 3}}, {\"id\": \"782cf1a5-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Learn Procurement\", \"col\": 3}}, {\"id\": \"9d8320b3-9\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Material Request\", \"col\": 3}}, {\"id\": \"b8e79c2d-a\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Purchase Analytics\", \"col\": 3}}, {\"id\": \"bece8231-e\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Purchase Order Analysis\", \"col\": 3}}, {\"id\": \"da93143a-6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Dashboard\", \"col\": 3}}, {\"id\": \"ea69f535-2\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ec205962-5\", \"type\": \"header\", \"data\": {\"text\": \"<h4>Charts</h4>\", \"col\": 12}}, {\"id\": \"j3dJGo8Ok6\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Purchase Order Trends\", \"col\": 12}}, {\"id\": \"bfcb23c0-6\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"f5229482-8\", \"type\": \"header\", \"data\": {\"text\": \"<h4>More Options</h4>\", \"col\": 12}}, {\"id\": \"QwqyG6XuUt\", \"type\": \"card\", \"data\": {\"card_name\": \"Buying\", \"col\": 4}}, {\"id\": \"bTPjOxC_N_\", \"type\": \"card\", \"data\": {\"card_name\": \"Items & Pricing\", \"col\": 4}}, {\"id\": \"87ht0HIneb\", \"type\": \"card\", \"data\": {\"card_name\": \"Settings\", \"col\": 4}}, {\"id\": \"EDOsBOmwgw\", \"type\": \"card\", \"data\": {\"card_name\": \"Supplier\", \"col\": 4}}, {\"id\": \"oWNNIiNb2i\", \"type\": \"card\", \"data\": {\"card_name\": \"Supplier Scorecard\", \"col\": 4}}, {\"id\": \"7F_13-ihHB\", \"type\": \"card\", \"data\": {\"card_name\": \"Key Reports\", \"col\": 4}}, {\"id\": \"pfwiLvionl\", \"type\": \"card\", \"data\": {\"card_name\": \"Other Reports\", \"col\": 4}}, {\"id\": \"8ySDy6s4qn\", \"type\": \"card\", \"data\": {\"card_name\": \"Regional\", \"col\": 4}}]",
  "creation": "2020-01-28 11:50:26.195467",
  "custom_blocks": [],
  "docstatus": 0,
@@ -525,12 +525,34 @@
  "sequence_id": 5.0,
  "shortcuts": [
   {
-   "color": "Green",
-   "format": "{} Available",
+   "label": "Supplier",
+   "link_to": "Supplier",
+   "type": "DocType",
+   "color": "Blue"
+  },
+  {
+   "label": "Request for Quotation",
+   "link_to": "Request for Quotation",
+   "type": "DocType",
+   "color": "Blue"
+  },
+  {
+   "label": "Purchase Order",
+   "link_to": "Purchase Order",
+   "type": "DocType",
+   "color": "Green"
+  },
+  {
+   "label": "Purchase Invoice",
+   "link_to": "Purchase Invoice",
+   "type": "DocType",
+   "color": "Green"
+  },
+  {
    "label": "Item",
    "link_to": "Item",
-   "stats_filter": "{\n    \"disabled\": 0\n}",
-   "type": "DocType"
+   "type": "DocType",
+   "color": "Grey"
   },
   {
    "color": "Grey",
@@ -545,14 +567,6 @@
    "label": "Material Request",
    "link_to": "Material Request",
    "stats_filter": "{\n    \"company\": [\"like\", '%' + frappe.defaults.get_global_default(\"company\") + '%'],\n    \"status\": \"Pending\"\n}",
-   "type": "DocType"
-  },
-  {
-   "color": "Yellow",
-   "format": "{}  To Receive",
-   "label": "Purchase Order",
-   "link_to": "Purchase Order",
-   "stats_filter": "{\n    \"company\": [\"like\", '%' + frappe.defaults.get_global_default(\"company\") + '%'],\n    \"status\":[\"in\", [\"To Receive\", \"To Receive and Bill\"]]\n}",
    "type": "DocType"
   },
   {

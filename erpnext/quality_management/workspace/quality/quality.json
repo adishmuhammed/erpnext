@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Your Shortcuts</b></span>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Quality Goal\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Quality Procedure\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Quality Inspection\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Quality Review\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Quality Action\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Non Conformance\",\"col\":3}},{\"type\":\"spacer\",\"data\":{\"col\":12}},{\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports & Masters</b></span>\",\"col\":12}},{\"type\":\"card\",\"data\":{\"card_name\":\"Goal and Procedure\",\"col\":4}},{\"type\":\"card\",\"data\":{\"card_name\":\"Feedback\",\"col\":4}},{\"type\":\"card\",\"data\":{\"card_name\":\"Meeting\",\"col\":4}},{\"type\":\"card\",\"data\":{\"card_name\":\"Review and Action\",\"col\":4}}]",
+ "content": "[{\"id\": \"a644f371-9\", \"type\": \"header\", \"data\": {\"text\": \"\\n        <div class=\\\"dashboard-banner\\\">\\n            <h4>Welcome to Quality</h4>\\n            <p>Ensure product quality and compliance.</p>\\n            <ul>\\n                <li><b>Quality Inspection:</b> Record quality checks.</li>\\n            </ul>\\n        </div>\\n        \", \"col\": 12}}, {\"id\": \"b33ad86e-9\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"1b740a6d-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quality Inspection\", \"col\": 3}}, {\"id\": \"4952dd6b-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quality Goal\", \"col\": 3}}, {\"id\": \"faee9e76-6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quality Procedure\", \"col\": 3}}, {\"id\": \"38747821-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quality Review\", \"col\": 3}}, {\"id\": \"abaa5959-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Quality Action\", \"col\": 3}}, {\"id\": \"1c4d882e-f\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Non Conformance\", \"col\": 3}}, {\"id\": \"697da64b-f\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"0789fdfe-3\", \"type\": \"header\", \"data\": {\"text\": \"<h4>More Options</h4>\", \"col\": 12}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Goal and Procedure\", \"col\": 4}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Feedback\", \"col\": 4}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Meeting\", \"col\": 4}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Review and Action\", \"col\": 4}}]",
  "creation": "2020-03-02 15:49:28.632014",
  "custom_blocks": [],
  "docstatus": 0,
@@ -158,6 +158,12 @@
  "sequence_id": 9.0,
  "shortcuts": [
   {
+   "label": "Quality Inspection",
+   "link_to": "Quality Inspection",
+   "type": "DocType",
+   "color": "Blue"
+  },
+  {
    "color": "Grey",
    "label": "Quality Goal",
    "link_to": "Quality Goal",
@@ -168,12 +174,6 @@
    "doc_view": "Tree",
    "label": "Quality Procedure",
    "link_to": "Quality Procedure",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "label": "Quality Inspection",
-   "link_to": "Quality Inspection",
    "type": "DocType"
   },
   {

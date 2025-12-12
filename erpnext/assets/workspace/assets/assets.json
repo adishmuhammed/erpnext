@@ -5,7 +5,7 @@
    "label": "Asset Value Analytics"
   }
  ],
- "content": "[{\"type\":\"onboarding\",\"data\":{\"onboarding_name\":\"Assets\",\"col\":12}},{\"type\":\"chart\",\"data\":{\"chart_name\":\"Asset Value Analytics\",\"col\":12}},{\"type\":\"spacer\",\"data\":{\"col\":12}},{\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Your Shortcuts</b></span>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Asset\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Asset Category\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Fixed Asset Register\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Dashboard\",\"col\":3}},{\"type\":\"spacer\",\"data\":{\"col\":12}},{\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports & Masters</b></span>\",\"col\":12}},{\"type\":\"card\",\"data\":{\"card_name\":\"Assets\",\"col\":4}},{\"type\":\"card\",\"data\":{\"card_name\":\"Maintenance\",\"col\":4}},{\"type\":\"card\",\"data\":{\"card_name\":\"Reports\",\"col\":4}}]",
+ "content": "[{\"id\": \"501093f4-8\", \"type\": \"header\", \"data\": {\"text\": \"\\n        <div class=\\\"dashboard-banner\\\">\\n            <h4>Welcome to Assets</h4>\\n            <p>Manage fixed assets and depreciation.</p>\\n            <ul>\\n                <li><b>Asset:</b> Track fixed assets.</li>\\n                <li><b>Asset Maintenance:</b> Schedule asset maintenance.</li>\\n            </ul>\\n        </div>\\n        \", \"col\": 12}}, {\"id\": \"dbb4aa20-9\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"e9d5d3cb-5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Asset\", \"col\": 3}}, {\"id\": \"a5e38b02-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Asset Maintenance\", \"col\": 3}}, {\"id\": \"f7471cba-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Asset Category\", \"col\": 3}}, {\"id\": \"4e74d209-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fixed Asset Register\", \"col\": 3}}, {\"id\": \"32b0b337-c\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Dashboard\", \"col\": 3}}, {\"id\": \"a7a7cb5f-2\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"5950c2bd-6\", \"type\": \"header\", \"data\": {\"text\": \"<h4>Charts</h4>\", \"col\": 12}}, {\"type\": \"chart\", \"data\": {\"chart_name\": \"Asset Value Analytics\", \"col\": 12}}, {\"id\": \"fbcaf862-8\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"3772d2f3-4\", \"type\": \"header\", \"data\": {\"text\": \"<h4>More Options</h4>\", \"col\": 12}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Assets\", \"col\": 4}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Maintenance\", \"col\": 4}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
  "creation": "2020-03-02 15:43:27.634865",
  "custom_blocks": [],
  "docstatus": 0,
@@ -212,7 +212,14 @@
   {
    "label": "Asset",
    "link_to": "Asset",
-   "type": "DocType"
+   "type": "DocType",
+   "color": "Blue"
+  },
+  {
+   "label": "Asset Maintenance",
+   "link_to": "Asset Maintenance",
+   "type": "DocType",
+   "color": "Grey"
   },
   {
    "label": "Asset Category",
