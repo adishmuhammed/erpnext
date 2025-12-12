@@ -1,7 +1,7 @@
 {
  "app": "erpnext",
  "charts": [],
- "content": "[{\"id\":\"csBCiDglCE\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Your Shortcuts</b></span>\",\"col\":12}},{\"id\":\"YHCQG3wAGv\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"BOM Creator\",\"col\":3}},{\"id\":\"xit0dg7KvY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"BOM\",\"col\":3}},{\"id\":\"LRhGV9GAov\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Production Plan\",\"col\":3}},{\"id\":\"69KKosI6Hg\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Work Order\",\"col\":3}},{\"id\":\"PwndxuIpB3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Job Card\",\"col\":3}},{\"id\":\"Ubj6zXcmIQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Plant Floor\",\"col\":3}},{\"id\":\"OtMcArFRa5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"BOM Stock Report\",\"col\":3}},{\"id\":\"76yYsI5imF\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Production Planning Report\",\"col\":3}},{\"id\":\"PIQJYZOMnD\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Learn Manufacturing\",\"col\":3}},{\"id\":\"OaiDqTT03Y\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Forecasting\",\"col\":3}},{\"id\":\"bN_6tHS-Ct\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"yVEFZMqVwd\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports &amp; Masters</b></span>\",\"col\":12}},{\"id\":\"rwrmsTI58-\",\"type\":\"card\",\"data\":{\"card_name\":\"Production\",\"col\":4}},{\"id\":\"6dnsyX-siZ\",\"type\":\"card\",\"data\":{\"card_name\":\"Bill of Materials\",\"col\":4}},{\"id\":\"m5puAHoHWB\",\"type\":\"card\",\"data\":{\"card_name\":\"Subcontracting\",\"col\":4}},{\"id\":\"CIq-v5f5KC\",\"type\":\"card\",\"data\":{\"card_name\":\"Reports\",\"col\":4}},{\"id\":\"8RRiQeYr0G\",\"type\":\"card\",\"data\":{\"card_name\":\"Tools\",\"col\":4}},{\"id\":\"Pu8z7-82rT\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
+ "content": "[{\"id\": \"053c74f4-c\", \"type\": \"header\", \"data\": {\"text\": \"\\n        <div class=\\\"dashboard-banner\\\">\\n            <h4>Welcome to Manufacturing</h4>\\n            <p>Manage production and bills of materials.</p>\\n            <ul>\\n                <li><b>Work Order:</b> Manage production orders.</li>\\n                <li><b>BOM:</b> Define Bills of Materials for products.</li>\\n                <li><b>Job Card:</b> Track operations on the shop floor.</li>\\n            </ul>\\n        </div>\\n        \", \"col\": 12}}, {\"id\": \"bf829421-e\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"68593cab-e\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Work Order\", \"col\": 3}}, {\"id\": \"34ba7971-e\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"BOM\", \"col\": 3}}, {\"id\": \"3bdcf97a-f\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Job Card\", \"col\": 3}}, {\"id\": \"496dccde-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Learn Manufacturing\", \"col\": 3}}, {\"id\": \"5e92731d-7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Plant Floor\", \"col\": 3}}, {\"id\": \"0f6b6e8c-9\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"BOM Creator\", \"col\": 3}}, {\"id\": \"ecf7b1a8-d\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Production Plan\", \"col\": 3}}, {\"id\": \"fa9509c4-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Forecasting\", \"col\": 3}}, {\"id\": \"475fbd28-d\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"BOM Stock Report\", \"col\": 3}}, {\"id\": \"c1de4a73-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Production Planning Report\", \"col\": 3}}, {\"id\": \"959c351b-9\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"07b73a44-5\", \"type\": \"header\", \"data\": {\"text\": \"<h4>More Options</h4>\", \"col\": 12}}, {\"id\": \"rwrmsTI58-\", \"type\": \"card\", \"data\": {\"card_name\": \"Production\", \"col\": 4}}, {\"id\": \"6dnsyX-siZ\", \"type\": \"card\", \"data\": {\"card_name\": \"Bill of Materials\", \"col\": 4}}, {\"id\": \"m5puAHoHWB\", \"type\": \"card\", \"data\": {\"card_name\": \"Subcontracting\", \"col\": 4}}, {\"id\": \"CIq-v5f5KC\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}, {\"id\": \"8RRiQeYr0G\", \"type\": \"card\", \"data\": {\"card_name\": \"Tools\", \"col\": 4}}, {\"id\": \"Pu8z7-82rT\", \"type\": \"card\", \"data\": {\"card_name\": \"Settings\", \"col\": 4}}]",
  "creation": "2020-03-02 17:11:37.032604",
  "custom_blocks": [],
  "docstatus": 0,
@@ -452,6 +452,24 @@
  "sequence_id": 8.0,
  "shortcuts": [
   {
+   "label": "Work Order",
+   "link_to": "Work Order",
+   "type": "DocType",
+   "color": "Blue"
+  },
+  {
+   "label": "BOM",
+   "link_to": "BOM",
+   "type": "DocType",
+   "color": "Grey"
+  },
+  {
+   "label": "Job Card",
+   "link_to": "Job Card",
+   "type": "DocType",
+   "color": "Green"
+  },
+  {
    "color": "Grey",
    "doc_view": "List",
    "label": "Learn Manufacturing",
@@ -475,33 +493,9 @@
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "BOM",
-   "link_to": "BOM",
-   "stats_filter": "{\"is_active\":[\"=\",1]}",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "doc_view": "List",
    "label": "Production Plan",
    "link_to": "Production Plan",
    "stats_filter": "{\"status\":[\"not in\",[\"Closed\",\"Cancelled\",\"Completed\"]]}",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "doc_view": "List",
-   "label": "Work Order",
-   "link_to": "Work Order",
-   "stats_filter": "{\"status\":[\"not in\",[\"Closed\",\"Cancelled\",\"Completed\"]]}",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "doc_view": "List",
-   "label": "Job Card",
-   "link_to": "Job Card",
-   "stats_filter": "{\"status\":[\"not in\",[\"Cancelled\",\"Completed\",null]]}",
    "type": "DocType"
   },
   {
